@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.netlify/
+dist/
+.DS_Store
+
+# NIV text. API.Bible does not allow redistributing it, so it is never committed.
+# Create it with: node scripts/fetch-luke.mjs
+data/
