@@ -1,4 +1,4 @@
-// Downloads Luke (NIV) from API.Bible and writes data/luke.json.
+// Downloads Luke (NIV) from API.Bible and writes public/data/luke.json.
 // Run: node scripts/fetch-luke.mjs   (needs Node 20.12 or newer)
 //
 // The key comes from API_BIBLE_KEY, set in .env or in the environment (Netlify).
@@ -17,7 +17,7 @@ const OMITTED_VERSES = { 17: [36], 23: [17] };
 
 const root = new URL("../", import.meta.url);
 const envFile = fileURLToPath(new URL(".env", root));
-const outFile = fileURLToPath(new URL("data/luke.json", root));
+const outFile = fileURLToPath(new URL("public/data/luke.json", root));
 
 async function getJson(path, key) {
   const res = await fetch(API + path, {
@@ -187,7 +187,7 @@ async function main() {
 
   // Write to a temporary file first, so a failure never leaves a half-written luke.json.
   const output = { book: "Luke", translation: "NIV", copyright, fetchedAt: new Date().toISOString(), chapters };
-  await mkdir(new URL("data/", root), { recursive: true });
+  await mkdir(new URL("public/data/", root), { recursive: true });
   const tempFile = `${outFile}.tmp`;
   try {
     await writeFile(tempFile, JSON.stringify(output));

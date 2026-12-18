@@ -1,0 +1,6 @@
+[build]
+  command = "node scripts/fetch-luke.mjs"
+  publish = "public"
+
+[build.environment]
+  NODE_VERSION = "22"

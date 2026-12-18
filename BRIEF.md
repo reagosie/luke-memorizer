@@ -1,7 +1,7 @@
 # Luke Memorizer: project brief for Claude Code
 
 ## 1. Who and why
-Reagan is memorizing the Gospel of Luke in the NIV, about one chapter per month, and has finished chapters 1-8. His problem is retention: earlier chapters fade because he doesn't spend enough time with the text. He wants a web app he will WANT to open many times a day, for example on a work break. Engaging and mentally stimulating, not points-and-streaks gamification. Time with the text is the point.
+Reagan is memorizing the Gospel of Luke in the NIV, about one chapter per month, and has finished chapters 1-8. His problem is retention: earlier chapters fade because he doesn't spend enough time with the text. He wants a web app he will WANT to open many times a day, for example on a work break. Engaging and mentally stimulating, not points-and-streaks gamification. Time with the text is the point. (Update, 2026-12-18: Reagan asked for a daily streak and a minute counter with a goal of 15 minutes a day. Still no points.)
 
 Reagan is a developer (FlutterFlow, WordPress, Firebase, AWS). Be direct, concise, and offer options on real decisions.
 
